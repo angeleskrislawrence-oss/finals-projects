@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JDM Showcase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h1>JDM</h1>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="cars.html">Cars</a></li>
+        <li><a href="about.html">About</a></li>
+    </ul>
+</nav>
+
+<header class="hero">
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+        <h1>JDM SHOWCASE</h1>
+
+        <p>Explore legendary Japanese performance cars and street culture.</p>
+
+        <a href="cars.html" class="btn">Explore Cars</a>
+    </div>
+</header>
+
+<audio id="bgMusic" loop>
+    <source src="music/six-days.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+</audio>
+
+<script>
+const bgMusic = document.getElementById("bgMusic");
+
+document.addEventListener("click", () => {
+    bgMusic.play().catch(error => console.log(error));
+}, { once: true });
+</script>
+
+</body>
+</html>
